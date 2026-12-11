@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 401"
+  short_description: "站牌线描：把照片场景画成单色透视旅行海报，配通栏标题"
+  default_prompt: "Use $xxd-panel-401 to turn my photo into Station-Line Poster artwork."

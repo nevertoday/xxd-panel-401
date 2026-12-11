@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 401｜Station-Line Travel Poster: keeps the photograph above and redraws its subject and setting below as a monochrome travel illustration on warm ivory. A vivid hue from the photo fills solid silhouettes, while uniform monoline outlines reduce the surroundings to geometric facades and a one-point-perspective corridor; occasional gingham checks add a patterned accent. The symmetrical composition grounds the subject in a foreground band and balances it with a large condensed title, a small caption and an English word. Text may be in any language, with Chinese in simplified characters. Suits clear subjects and scenes with strong depth, including food, street objects, people, flowers and architecture. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-401 or asks for monochrome line-art travel posters, station-sign titles or nostalgic photo illustrations.",
+  "short_description": "站牌线描：把照片场景画成单色透视旅行海报，配通栏标题",
+  "zh-CN": {
+    "name": "站牌线描",
+    "tagline": "把照片场景收成单色线描旅行海报，配上站牌式通栏标题。",
+    "look": "上半保留原照片的真实摄影风貌，下半换成暖象牙白底的单色旅行海报插画。主体以实心剪影出现，环境用等粗线条勾出层叠几何立面，并以一点透视收向中央；局部格纹让画面多出一处节奏，颜色取自照片里最醒目的饱和色。构图左右对称，主体沉在前景横带，上方通栏大标题与它配重；标题取自照片中的具体地点或物件，下面配一行小注释和一个英文词。",
+    "traits": [
+      "暖象牙白底色",
+      "单色实心主体剪影",
+      "一点透视几何街景",
+      "局部格纹填充",
+      "站牌式通栏标题"
+    ],
+    "good": [
+      "有清楚主体和纵深的街道或建筑照片",
+      "轮廓鲜明的食物、花朵、动物或日常物件",
+      "单个人物与两侧环境形成对称空间的照片"
+    ],
+    "poor": [
+      "主体和背景混在一起、难以提炼轮廓的照片",
+      "需要保留自然多色细节或复杂写实质感的照片",
+      "没有纵深关系的杂乱近景或拥挤人群"
+    ]
+  },
+  "en": {
+    "name": "Station-Line Poster",
+    "tagline": "Turns a photo into a single-colour line-art travel poster with a station-sign title.",
+    "look": "The upper half keeps the photograph's true photographic look; the lower half becomes a monochrome travel illustration on warm ivory. The subject appears as a solid silhouette, while uniform-weight lines reduce the surroundings to stacked geometric facades that recede in one-point perspective; occasional gingham checks add a patterned accent, and the colour comes from the photo's most striking saturated hue. The composition is symmetrical, grounding the subject in a foreground band and balancing it with a full-width title above. The title names a concrete place or object in the photo, with a small caption and an English word beneath it.",
+    "traits": [
+      "Warm ivory ground",
+      "Solid monochrome silhouette",
+      "One-point-perspective streetscape",
+      "Gingham-check accents",
+      "Station-sign title"
+    ],
+    "good": [
+      "Street or building photos with a clear subject and depth",
+      "Food, flowers, animals or everyday objects with distinct outlines",
+      "A single person framed by a balanced setting"
+    ],
+    "poor": [
+      "Photos where the subject merges into its background",
+      "Requests to preserve natural multicolour detail or photographic texture throughout",
+      "Chaotic close-ups or crowds without a clear depth structure"
+    ]
+  },
+  "ja": {
+    "name": "駅名板の線画",
+    "tagline": "写真を単色の線画旅行ポスターにまとめ、駅名板のような大見出しを添えます。",
+    "look": "上半分には写真本来の写真的な印象が残り、下半分は温かなアイボリー地の単色旅行ポスターになります。主体は塗りつぶしたシルエットで描き、周囲は均一な太さの線で幾何学的な建物に整理して一点透視で中央へ導きます。ところどころの格子柄がアクセントになり、色は写真で最も目を引く鮮やかな色から取ります。左右対称の構図で主体を手前の横帯に置き、上には写真の具体的な場所や物を示す横幅いっぱいの見出し、その下には短い説明と英単語を添えます。",
+    "traits": [
+      "温かなアイボリー地",
+      "単色のシルエット",
+      "一点透視の街並み",
+      "格子柄のアクセント",
+      "駅名板風の大見出し"
+    ],
+    "good": [
+      "主体が明確で奥行きのある街角や建物の写真",
+      "輪郭のはっきりした料理、花、動物、日用品",
+      "均整のとれた空間に一人の人物がいる写真"
+    ],
+    "poor": [
+      "主体と背景の境目が分かりにくい写真",
+      "自然な多色の細部や写真らしい質感を保ちたい場合",
+      "奥行きのない雑然とした接写や混雑した群衆"
+    ]
+  },
+  "ko": {
+    "name": "역명판 선화",
+    "tagline": "사진을 단색 선화 여행 포스터로 바꾸고 역명판 같은 큰 제목을 더합니다.",
+    "look": "위쪽 절반은 사진의 사실적인 모습을 유지하고, 아래쪽은 따뜻한 아이보리 바탕의 단색 여행 포스터 일러스트로 바뀝니다. 주체는 꽉 찬 실루엣으로 나타내고, 주변은 일정한 굵기의 선으로 층층이 쌓인 기하학적 입면을 그려 일점 투시로 중앙에 모읍니다. 부분적인 체크무늬가 리듬을 더하고, 색은 사진에서 가장 눈에 띄는 선명한 색을 가져옵니다. 좌우 대칭 구도에서 주체는 앞쪽 가로 띠에 놓이고, 위에는 사진 속 구체적인 장소나 사물을 담은 가로폭 제목이 균형을 이룹니다. 제목 아래에는 짧은 설명과 영어 단어 하나가 붙습니다.",
+    "traits": [
+      "따뜻한 아이보리 바탕",
+      "단색 실루엣 주체",
+      "일점 투시 거리 풍경",
+      "부분 체크무늬",
+      "역명판 같은 큰 제목"
+    ],
+    "good": [
+      "주체와 깊이가 분명한 거리나 건물 사진",
+      "윤곽이 뚜렷한 음식, 꽃, 동물, 생활용품",
+      "균형 잡힌 공간에 한 사람이 있는 사진"
+    ],
+    "poor": [
+      "주체와 배경의 경계를 알아보기 어려운 사진",
+      "자연스러운 여러 색의 세부나 사진 질감을 그대로 보존하려는 경우",
+      "깊이감 없는 복잡한 접사나 붐비는 군중"
+    ]
+  },
+  "ar": {
+    "name": "ملصق خطي للمحطة",
+    "tagline": "يحوّل الصورة إلى ملصق سفر أحادي اللون بخطوط وعنوان عريض يشبه لوحة اسم محطة.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي للصورة، بينما يصبح النصف السفلي رسماً لملصق سفر أحادي اللون على أرضية عاجية دافئة. يظهر العنصر الأساسي ككتلة ظلية مصمتة، وتختزل الخطوط الموحدة السماكة المحيط إلى واجهات هندسية متراكبة تتجه بمنظور نقطة واحدة نحو الوسط؛ وتضيف مربعات النسيج المتقاطعة لمسة إيقاعية، ويُستمد اللون من أبرز لون مشبع في الصورة. يتوازن التكوين المتماثل حول شريط أمامي يستقر فيه العنصر، ويعلوه عنوان عريض يمتد على العرض ويشير إلى مكان أو شيء محدد في الصورة. تحته تعليق صغير وكلمة باللغة الإنجليزية.",
+    "traits": [
+      "أرضية عاجية دافئة",
+      "كتلة ظلية أحادية اللون",
+      "مشهد بمنظور نقطة واحدة",
+      "لمسات مربعات متقاطعة",
+      "عنوان كلوحة اسم محطة"
+    ],
+    "good": [
+      "صور شوارع أو مبانٍ ذات عنصر واضح وعمق مكاني",
+      "أطعمة أو أزهار أو حيوانات أو أشياء يومية ذات محيط مميز",
+      "شخص واحد ضمن بيئة متوازنة على الجانبين"
+    ],
+    "poor": [
+      "صور يندمج فيها العنصر مع الخلفية ويصعب تمييز حدوده",
+      "طلب الحفاظ على التفاصيل الطبيعية متعددة الألوان أو الملمس الفوتوغرافي",
+      "لقطات قريبة مزدحمة أو حشود بلا عمق مكاني واضح"
+    ]
+  }
+}
